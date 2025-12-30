@@ -27,7 +27,7 @@ test.describe("Start Application Page Test Group @sep01", () => {
 
     let termsAndConditionsTextElement = newPage.locator("//bdt[@class='question']/strong[text()='TERMS AND CONDITIONS']");
 
-    //await expect(termsAndConditionsTextElement).toBeVisible();
+    await expect(termsAndConditionsTextElement).toBeVisible();
 
   });
 
